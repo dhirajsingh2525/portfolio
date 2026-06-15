@@ -30,7 +30,7 @@ const Projects = () => {
     desc:
       "AI-driven interview preparation platform built with Next.js, GenAI, and PostgreSQL for intelligent question generation and feedback.",
     github: "https://github.com/dhirajsingh2525/ai-interview-platform",
-    demo: "",
+    demo: "https://ai-interview-platform-ecru-nine.vercel.app/login",
   },
 ];
 
