@@ -1,0 +1,43 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: 'Poppins', sans-serif;
+  color: white;
+  overflow-x: hidden;
+
+  background:
+    radial-gradient(circle at top left,
+      rgba(235, 208, 53, 0.356),
+      transparent 25%
+    ),
+
+    radial-gradient(circle at bottom right,
+      rgba(47, 255, 255, 0.304),
+      transparent 25%
+    ),
+
+    radial-gradient(circle at center,
+      rgba(193, 48, 26, 0.356),
+      transparent 35%
+    ),
+
+    #050505;
+
+  background-attachment: fixed;
+}
+
+.app{
+  min-height: 100vh;
+  position: relative;
+
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(255,255,255,0.01),
+      rgba(255,255,255,0)
+    );
+}
